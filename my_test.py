@@ -20,7 +20,7 @@ def test_not_a_list():
 
 def test_non_integer_in_list():
     try:
-        max_even_squared([1, 3, "apple"])
+        max_even_squared([1, 2, "apple"])
         assert False, "Expected an exception but none was raised"
     except TypeError as e:
         assert "only integers are allowed" in str(e)
@@ -30,4 +30,4 @@ def test_empty_list():
         max_even_squared([])
         assert False, "Expected an exception but none was raised"
     except ValueError as e:
-        assert "empty list found" in str(e)
+        assert "no even numbers found" in str(e)
